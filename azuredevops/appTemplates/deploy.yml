@@ -94,4 +94,4 @@ jobs:
                   az aks get-credentials --name  ${{parameters.aksCluster}} --resource-group ${{parameters.aksResourceGroup}} --overwrite-existing
 
                   helm template $(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}} -n ${{parameters.namespace}}
-                  helm install ${{parameters.serviceName}} $(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}} -n ${{parameters.namespace}}
+                  helm upgrade -i ${{parameters.serviceName}} $(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}} -n ${{parameters.namespace}}

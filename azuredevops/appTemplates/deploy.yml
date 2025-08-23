@@ -67,10 +67,10 @@ jobs:
 
                   if [ "${{parameters.serviceName}}" != "config" ]; then                   
                      
-                      echo "Updating deployment files with image tags..."
-                      sed -i "s|acronlinestoredevuksouth001.azurecr.io/${{parameters.serviceName}}|${{parameters.acrName}}.azurecr.io/${{parameters.serviceName}}:${{parameters.imageTag}}|g" $(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}}/templates/deploy.yaml                  
-                      cat $(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}}/templates/deploy.yaml
-                   
+                      echo "Updating image tag in values.yaml"
+                      sed -i "s/tag:.*/tag:  ${{parameters.imageTag}}/" ./$(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}}values.yaml
+                      cat ./$(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}}values.yaml
+                                         
                   else
 
                     echo "Skipping image tag update for service 'config'"

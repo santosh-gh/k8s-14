@@ -7,5 +7,4 @@ orderService:
 
   waitForRabbitmq:
     image:
-      repository: busybox
-      tag: latest
+      repository: busybox:latest

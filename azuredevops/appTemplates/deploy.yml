@@ -50,7 +50,7 @@ jobs:
 
                   else
 
-                    kustomize build $(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}}/config/${{parameters.environment}} > $(Pipeline.Workspace)/${{parameters.artifactName}}/config/templates/deploy.yaml
+                    kustomize build $(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}}/${{parameters.environment}} > $(Pipeline.Workspace)/${{parameters.artifactName}}/config/templates/deploy.yaml
                     cat $(Pipeline.Workspace)/${{parameters.artifactName}}/${{parameters.serviceName}}/templates/deploy.yaml
 
                   fi

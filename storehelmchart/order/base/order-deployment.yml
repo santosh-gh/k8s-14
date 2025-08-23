@@ -63,7 +63,7 @@ spec:
             periodSeconds: 3
       initContainers:
         - name: wait-for-rabbitmq
-          image: "{{ .Values.orderService.waitForRabbitmq.image.repository }}:{{ .Values.orderService.waitForRabbitmq.image.tag }}"       
+          image: "{{ .Values.orderService.waitForRabbitmq.image.repository }}"       
           command:
             ["sh", "-c", "until nc -zv rabbitmq 5672; do echo waiting for rabbitmq; sleep 2; done;"]
           resources:

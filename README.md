@@ -1,4 +1,4 @@
-# Part 13: Deploying microservice applications in AKS using Helm Chart and Kustomize
+# Part 14: Deploying microservice applications in AKS using Helm Chart and Kustomize
 
     Overlay First Approach
 
@@ -54,13 +54,13 @@
              Deploy into multiple environments (dev, test, prod) through automated pipeline
 
     GitHub:  https://github.com/santosh-gh/k8s-10
-    YouTube: https://www.youtube.com/watch?v=VAiR3sNavh0
+    YouTube: https://www.youtube.com/watch?v=m5ZXmOk0IBs&t=24s
 
     Part11:  Manual Deployment (AzCLI + Docker + Helm + kustomize + kubectl)          
              Deploy into multiple environments (dev, test, prod) using command line tools.
 
     GitHub:  https://github.com/santosh-gh/k8s-11
-    YouTube: https://www.youtube.com/watch?v=VAiR3sNavh0
+    YouTube: https://www.youtube.com/watch?v=ZNHoZ_b85DQ&t=1s
 
     Part12:  Automated Deployment (AzCLI + Docker + Helm + kustomize + kubectl)
              Template First approach 
@@ -68,13 +68,20 @@
              Deploy into multiple environments (dev, test, prod) using Azure Pipeline.
 
     GitHub:  https://github.com/santosh-gh/k8s-12
-    YouTube: https://www.youtube.com/watch?v=VAiR3sNavh0
+    YouTube: https://www.youtube.com/watch?v=qxJyTHzWG4U
 
     Part13:  Manual Deployment (AzCLI + Docker + Helm + kustomize + kubectl)
              Overlay First approach             
              Deploy into multiple environments (dev, test, prod) thorough commands.
 
     GitHub:  https://github.com/santosh-gh/k8s-13
+    YouTube: https://www.youtube.com/watch?v=9uAM8FgNGmI&t=113s
+
+    Part14:  Automated Deployment (AzCLI + Docker + Helm + kustomize + kubectl)
+             Overlay First approach             
+             Deploy into multiple environments (dev, test, prod) thorough Azure Pipeline.
+
+    GitHub:  https://github.com/santosh-gh/k8s-14
     YouTube: https://www.youtube.com/watch?v=VAiR3sNavh0
 
 # Architesture
